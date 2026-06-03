@@ -1,0 +1,82 @@
+[
+  {
+    "key": "itContact",
+    "title": "IT kontakt z provozu",
+    "description": "Lokální kontakt pro provozní eskalace.",
+    "sortOrder": 10,
+    "enabled": true,
+    "icon": "phone"
+  },
+  {
+    "key": "access",
+    "title": "Vstup a vjezd",
+    "description": "Povolení, přístupy a související evidence.",
+    "sortOrder": 20,
+    "enabled": true,
+    "icon": "shield"
+  },
+  {
+    "key": "network",
+    "title": "Síť",
+    "description": "Plánek, popis a fotodokumentace.",
+    "sortOrder": 30,
+    "enabled": true,
+    "icon": "hash"
+  },
+  {
+    "key": "credit",
+    "title": "Kredit",
+    "description": "Dodavatel, verze a typ provozu nebo objednávky.",
+    "sortOrder": 40,
+    "enabled": true,
+    "icon": "spark"
+  },
+  {
+    "key": "creditDetails",
+    "title": "Detaily kreditu",
+    "description": "Importy, skripty, výstupy a další položky.",
+    "sortOrder": 50,
+    "enabled": true,
+    "icon": "section"
+  },
+  {
+    "key": "creditHw",
+    "title": "Kreditní HW",
+    "description": "Umístění, kusy, periferie a fotografie.",
+    "sortOrder": 60,
+    "enabled": true,
+    "icon": "section"
+  },
+  {
+    "key": "officeHwSw",
+    "title": "Kancelářský HW a SW",
+    "description": "Umístění, počet PC, tiskárny, vybavení a fotografie.",
+    "sortOrder": 70,
+    "enabled": true,
+    "icon": "section"
+  },
+  {
+    "key": "test",
+    "title": "Test",
+    "description": "test",
+    "sortOrder": 80,
+    "enabled": true,
+    "icon": "section"
+  },
+  {
+    "key": "other",
+    "title": "Ostatní",
+    "description": "Doplňková sekce pro další interní údaje.",
+    "sortOrder": 90,
+    "enabled": true,
+    "icon": "section"
+  },
+  {
+    "key": "cokoliv",
+    "title": "Cokoliv",
+    "description": "popis",
+    "sortOrder": 100,
+    "enabled": true,
+    "icon": "building"
+  }
+]

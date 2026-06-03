@@ -1,0 +1,99 @@
+[
+  {
+    "id": "7694fc88-556b-47fa-a406-0735a2f6c42d",
+    "key": "ServerS4",
+    "sectionKey": "creditHw",
+    "label": "Server Septim",
+    "type": "textarea",
+    "required": false,
+    "placeholder": "Server",
+    "helpText": "Server je server",
+    "sortOrder": 0,
+    "enabled": true,
+    "defaultValue": "",
+    "selectOptions": []
+  },
+  {
+    "id": "card-status",
+    "key": "cardStatus",
+    "sectionKey": "other",
+    "label": "Stav IT karty",
+    "type": "select",
+    "required": true,
+    "placeholder": "",
+    "helpText": "",
+    "sortOrder": 10,
+    "enabled": true,
+    "defaultValue": "todo",
+    "selectOptions": [
+      {
+        "value": "todo",
+        "label": "Rozpracováno"
+      },
+      {
+        "value": "inProgress",
+        "label": "V řešení"
+      },
+      {
+        "value": "done",
+        "label": "Hotovo"
+      }
+    ]
+  },
+  {
+    "id": "last-check-date",
+    "key": "lastCheckDate",
+    "sectionKey": "other",
+    "label": "Datum poslední kontroly",
+    "type": "date",
+    "required": false,
+    "placeholder": "",
+    "helpText": "",
+    "sortOrder": 20,
+    "enabled": false,
+    "defaultValue": "",
+    "selectOptions": []
+  },
+  {
+    "id": "next-check-date",
+    "key": "nextCheckDate",
+    "sectionKey": "other",
+    "label": "Datum příští kontroly",
+    "type": "date",
+    "required": false,
+    "placeholder": "",
+    "helpText": "",
+    "sortOrder": 30,
+    "enabled": false,
+    "defaultValue": "",
+    "selectOptions": []
+  },
+  {
+    "id": "card-complete",
+    "key": "cardComplete",
+    "sectionKey": "other",
+    "label": "Karta je doplněná",
+    "type": "boolean",
+    "required": false,
+    "placeholder": "",
+    "helpText": "",
+    "sortOrder": 40,
+    "enabled": false,
+    "defaultValue": false,
+    "selectOptions": []
+  },
+  {
+    "id": "card-tags",
+    "key": "cardTags",
+    "sectionKey": "other",
+    "label": "Tagy",
+    "type": "text",
+    "required": false,
+    "placeholder": "tag1, tag2, tag3",
+    "helpText": "Volitelné interní štítky.",
+    "sortOrder": 50,
+    "enabled": false,
+    "defaultValue": "",
+    "selectOptions": []
+  }
+]

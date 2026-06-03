@@ -1,0 +1,51 @@
+[
+  {
+    "sourceKey": "2710",
+    "values": {
+      "ServerS4": "",
+      "cardStatus": "todo"
+    },
+    "updatedAt": "2026-06-02T17:48:17.733Z",
+    "updatedBy": "UI user",
+    "lastChangedFields": [
+      "ServerS4",
+      "cardStatus"
+    ]
+  },
+  {
+    "sourceKey": "1380",
+    "values": {
+      "cardStatus": "todo"
+    },
+    "updatedAt": "2026-06-02T17:48:17.733Z",
+    "updatedBy": "UI user",
+    "lastChangedFields": [
+      "cardStatus"
+    ]
+  },
+  {
+    "sourceKey": "1400",
+    "values": {
+      "cardStatus": "todo"
+    },
+    "updatedAt": "2026-06-02T17:48:17.733Z",
+    "updatedBy": "UI user",
+    "lastChangedFields": [
+      "cardStatus"
+    ]
+  },
+  {
+    "sourceKey": "1080",
+    "values": {
+      "cardStatus": "todo",
+      "lastCheckDate": "",
+      "nextCheckDate": "",
+      "cardComplete": false,
+      "cardTags": "",
+      "ServerS4": ""
+    },
+    "updatedAt": "2026-06-02T17:48:17.733Z",
+    "updatedBy": "UI user",
+    "lastChangedFields": []
+  }
+]

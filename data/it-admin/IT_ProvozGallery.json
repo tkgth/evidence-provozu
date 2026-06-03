@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ca07aefa-1879-4b3e-86dc-1fc89d7a6deb",
+    "sourceKey": "1380",
+    "fileName": "Logo do e-mailu CZ(1).jpg",
+    "mimeType": "image/jpeg",
+    "size": 29724,
+    "uploadedAt": "2026-05-31T19:40:06.742Z",
+    "uploadedBy": "UI user",
+    "title": "Logo do e mailu CZ(1)",
+    "description": "",
+    "storageName": "ca07aefa-1879-4b3e-86dc-1fc89d7a6deb.jpg"
+  },
+  {
+    "id": "4aacda33-0cd1-4c94-b4f2-87a84feef690",
+    "sourceKey": "1380",
+    "fileName": "Screenshot_2026-05-22-07-50-22-084_com.android.chrome(1).jpg",
+    "mimeType": "image/jpeg",
+    "size": 473289,
+    "uploadedAt": "2026-05-31T19:40:06.730Z",
+    "uploadedBy": "UI user",
+    "title": "Screenshot 2026 05 22 07 50 22 084 com.android.chrome(1)",
+    "description": "",
+    "storageName": "4aacda33-0cd1-4c94-b4f2-87a84feef690.jpg"
+  },
+  {
+    "id": "6238d686-1c42-485a-be77-746dc98a4df2",
+    "sourceKey": "1380",
+    "fileName": "Logo do e-mailu CZ(2).jpg",
+    "mimeType": "image/jpeg",
+    "size": 29724,
+    "uploadedAt": "2026-05-31T19:40:06.728Z",
+    "uploadedBy": "UI user",
+    "title": "Logo do e mailu CZ(2)",
+    "description": "",
+    "storageName": "6238d686-1c42-485a-be77-746dc98a4df2.jpg"
+  },
+  {
+    "id": "7c8069b0-2c63-4749-a59b-615852353de4",
+    "sourceKey": "1080",
+    "fileName": "Screenshot_2026-05-22-07-50-22-084_com.android.chrome.jpg",
+    "mimeType": "image/jpeg",
+    "size": 473289,
+    "uploadedAt": "2026-05-31T18:24:23.459Z",
+    "uploadedBy": "UI user",
+    "title": "webcare",
+    "description": "",
+    "storageName": "7c8069b0-2c63-4749-a59b-615852353de4.jpg"
+  },
+  {
+    "id": "064f5e75-297f-4a66-b9c8-442c27c941b2",
+    "sourceKey": "2110",
+    "fileName": "Logo do e-mailu CZ(2).jpg",
+    "mimeType": "image/jpeg",
+    "size": 29724,
+    "uploadedAt": "2026-06-02T10:13:39.348Z",
+    "uploadedBy": "UI user",
+    "title": "Logo do e mailu CZ(2)",
+    "description": "",
+    "storageName": "064f5e75-297f-4a66-b9c8-442c27c941b2.jpg"
+  }
+]

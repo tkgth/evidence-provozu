@@ -1,0 +1,371 @@
+[
+  {
+    "id": "8e46dfae-9aab-43bd-83b5-4b05543f30a6",
+    "runId": "2bc67cee-7aa5-45a2-b369-d6c3c5b52848",
+    "timestamp": "2026-06-02T13:02:34.440Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Dry run dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "01d74a0d-1c58-4b90-9ca7-3324897b9500",
+    "runId": "2bc67cee-7aa5-45a2-b369-d6c3c5b52848",
+    "timestamp": "2026-06-02T13:02:34.420Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "6966c44c-4a49-4c9a-a6ab-5e43dc3187c6",
+    "runId": "2bc67cee-7aa5-45a2-b369-d6c3c5b52848",
+    "timestamp": "2026-06-02T13:02:34.420Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=sharepoint; worksheet=GTH Provozy; dryRun=true"
+  },
+  {
+    "id": "77e3968b-027b-461f-9e80-bef7dc48af67",
+    "runId": "6900f679-b680-44b9-b0dd-6533da395778",
+    "timestamp": "2026-06-02T11:13:39.954Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Dry run dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "d66f59cd-787b-41c1-8bbf-aaccb6c99e22",
+    "runId": "6900f679-b680-44b9-b0dd-6533da395778",
+    "timestamp": "2026-06-02T11:13:39.922Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "f874c1b2-3aa4-4200-a93a-fbd318674c4d",
+    "runId": "6900f679-b680-44b9-b0dd-6533da395778",
+    "timestamp": "2026-06-02T11:13:39.922Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=sharepoint; worksheet=GTH Provozy; dryRun=true"
+  },
+  {
+    "id": "8ca4c108-9363-48f6-85c0-26cf8565c20a",
+    "runId": "d61853a1-11a9-4968-b8f5-8a19dc31380b",
+    "timestamp": "2026-06-02T11:13:33.917Z",
+    "level": "error",
+    "code": "SYNC_FAIL",
+    "message": "Sync selhal.",
+    "details": "ENOENT: no such file or directory, open 'C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.x'"
+  },
+  {
+    "id": "f9e45d85-35ad-4442-bb92-d806299bbcfe",
+    "runId": "d61853a1-11a9-4968-b8f5-8a19dc31380b",
+    "timestamp": "2026-06-02T11:13:33.916Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.x"
+  },
+  {
+    "id": "43cb25b8-0bef-4ea6-863d-276da34ae6c5",
+    "runId": "d61853a1-11a9-4968-b8f5-8a19dc31380b",
+    "timestamp": "2026-06-02T11:13:33.916Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=sharepoint; worksheet=GTH Provozy; dryRun=true"
+  },
+  {
+    "id": "7f7f830d-1658-4346-b291-da6aa96e341d",
+    "runId": "a6441788-f84c-4ad5-8602-2a50590738de",
+    "timestamp": "2026-06-02T11:13:21.821Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Dry run dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "fc2e1700-2f61-4e9f-921a-bb14bed10bf0",
+    "runId": "a6441788-f84c-4ad5-8602-2a50590738de",
+    "timestamp": "2026-06-02T11:13:21.805Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "9eca2f48-509e-49eb-a0eb-644d847d6ea5",
+    "runId": "a6441788-f84c-4ad5-8602-2a50590738de",
+    "timestamp": "2026-06-02T11:13:21.805Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=true"
+  },
+  {
+    "id": "2eaf42e1-e903-41a6-a778-87fd61590109",
+    "runId": "f46ef46f-5ea2-4410-b9ae-e20f54e1564c",
+    "timestamp": "2026-06-02T10:32:57.973Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Dry run dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "2f0fe34f-7ccc-4a81-99bc-a558bb17dcc5",
+    "runId": "f46ef46f-5ea2-4410-b9ae-e20f54e1564c",
+    "timestamp": "2026-06-02T10:32:57.938Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "cfaef761-5e81-4aca-ac7e-28bd4b61dc1b",
+    "runId": "f46ef46f-5ea2-4410-b9ae-e20f54e1564c",
+    "timestamp": "2026-06-02T10:32:57.938Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=true"
+  },
+  {
+    "id": "c3441f39-d334-4d12-b761-ee784688305f",
+    "runId": "a1f189ae-2c93-47bf-9aa7-6f79e1d7bf7d",
+    "timestamp": "2026-05-31T17:11:42.678Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Dry run dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "ab5fefb7-6646-4ac6-beb6-aa866b44b758",
+    "runId": "a1f189ae-2c93-47bf-9aa7-6f79e1d7bf7d",
+    "timestamp": "2026-05-31T17:11:42.657Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "c92a9798-154a-4fff-bb16-7bbb8643e580",
+    "runId": "a1f189ae-2c93-47bf-9aa7-6f79e1d7bf7d",
+    "timestamp": "2026-05-31T17:11:42.657Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=true"
+  },
+  {
+    "id": "e5181347-2da0-41b8-b915-0a1cf757d034",
+    "runId": "0a2a3592-171b-4312-a626-98ebb6599a3a",
+    "timestamp": "2026-05-31T16:47:35.764Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Sync dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "ad9308bf-8c8e-485f-861a-8254d84b2418",
+    "runId": "0a2a3592-171b-4312-a626-98ebb6599a3a",
+    "timestamp": "2026-05-31T16:47:35.698Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "4c66d925-1fbb-4304-ab28-369d6872936f",
+    "runId": "0a2a3592-171b-4312-a626-98ebb6599a3a",
+    "timestamp": "2026-05-31T16:47:35.698Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=false"
+  },
+  {
+    "id": "ac106cfd-4619-4066-ba17-2352a25b2c8e",
+    "runId": "2e6c8e2e-3151-4eb7-b018-f35a5e6569fa",
+    "timestamp": "2026-05-31T16:47:15.837Z",
+    "level": "error",
+    "code": "SYNC_FAIL",
+    "message": "Sync selhal.",
+    "details": "Failed to download workbook: 401 Unauthorized"
+  },
+  {
+    "id": "07125a85-8e43-4935-8d9b-cfd2d1740dc9",
+    "runId": "2e6c8e2e-3151-4eb7-b018-f35a5e6569fa",
+    "timestamp": "2026-05-31T16:47:14.844Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "https://gthcz.sharepoint.com/:x:/r/_layouts/15/Doc.aspx"
+  },
+  {
+    "id": "9a335759-9ab8-4fdb-b451-82590f4e81c9",
+    "runId": "2e6c8e2e-3151-4eb7-b018-f35a5e6569fa",
+    "timestamp": "2026-05-31T16:47:14.844Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=false"
+  },
+  {
+    "id": "2d2c0aa4-00a2-46f9-9be7-02f74620033f",
+    "runId": "24bc3734-8d0d-4543-9126-586a2c9b9d9d",
+    "timestamp": "2026-05-31T16:44:33.622Z",
+    "level": "error",
+    "code": "SYNC_FAIL",
+    "message": "Sync selhal.",
+    "details": "ENOENT: no such file or directory, open 'C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.x'"
+  },
+  {
+    "id": "d4ed2ca8-3835-4e95-a6eb-0658823ec0a8",
+    "runId": "24bc3734-8d0d-4543-9126-586a2c9b9d9d",
+    "timestamp": "2026-05-31T16:44:33.620Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.x"
+  },
+  {
+    "id": "09d02ae2-7a1c-45a3-8037-e4b2bbb33841",
+    "runId": "24bc3734-8d0d-4543-9126-586a2c9b9d9d",
+    "timestamp": "2026-05-31T16:44:33.620Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=false"
+  },
+  {
+    "id": "6e904db4-a1a5-454f-a984-f294dcd11c7c",
+    "runId": "fdd64769-7f93-4be7-9a77-fb106015c18b",
+    "timestamp": "2026-05-31T16:03:31.926Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Sync dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "cd331a6f-1e10-41de-b654-3b031368f5d7",
+    "runId": "fdd64769-7f93-4be7-9a77-fb106015c18b",
+    "timestamp": "2026-05-31T16:03:31.865Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "29efb63b-0d76-4c47-8768-97c5bd5adfb1",
+    "runId": "fdd64769-7f93-4be7-9a77-fb106015c18b",
+    "timestamp": "2026-05-31T16:03:31.865Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=false"
+  },
+  {
+    "id": "16257aa9-6363-4b8d-bd9b-17a1e234ebca",
+    "runId": "55512f39-9c6e-46c6-9481-2e052849809c",
+    "timestamp": "2026-05-31T16:03:24.165Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Sync dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "7257f20e-08b3-45c3-8818-b8f8747b048d",
+    "runId": "55512f39-9c6e-46c6-9481-2e052849809c",
+    "timestamp": "2026-05-31T16:03:24.130Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "5b933452-2434-4802-b217-3ec8db093636",
+    "runId": "55512f39-9c6e-46c6-9481-2e052849809c",
+    "timestamp": "2026-05-31T16:03:24.130Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=false"
+  },
+  {
+    "id": "a705482d-66f5-4b91-8685-4faed102c069",
+    "runId": "3c4dbe2e-b8ff-4244-b971-0a33db8431d7",
+    "timestamp": "2026-05-31T16:03:16.920Z",
+    "level": "error",
+    "code": "SYNC_FAIL",
+    "message": "Sync selhal.",
+    "details": "EISDIR: illegal operation on a directory, read"
+  },
+  {
+    "id": "6f2aca7d-4464-4632-92f6-4711e2e5e19a",
+    "runId": "3c4dbe2e-b8ff-4244-b971-0a33db8431d7",
+    "timestamp": "2026-05-31T16:03:16.918Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\"
+  },
+  {
+    "id": "aff2a7b4-d20a-44ad-81d5-ee5b52e9e1fd",
+    "runId": "3c4dbe2e-b8ff-4244-b971-0a33db8431d7",
+    "timestamp": "2026-05-31T16:03:16.918Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=false"
+  },
+  {
+    "id": "5efd00f5-4007-4c9f-b6cf-8bd3bb78dade",
+    "runId": "3441b921-5a3f-46ae-a69c-64d13a64cfa4",
+    "timestamp": "2026-05-31T16:02:51.748Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Sync dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "484ddfcf-0fc6-44c5-acea-3045dab580e2",
+    "runId": "3441b921-5a3f-46ae-a69c-64d13a64cfa4",
+    "timestamp": "2026-05-31T16:02:51.712Z",
+    "level": "info",
+    "code": "SYNC_READ",
+    "message": "Načítám zdrojový Excel.",
+    "details": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx"
+  },
+  {
+    "id": "fe1e2ca6-e4c1-421b-9720-ed5155344c78",
+    "runId": "3441b921-5a3f-46ae-a69c-64d13a64cfa4",
+    "timestamp": "2026-05-31T16:02:51.712Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=false"
+  },
+  {
+    "id": "9c98db1f-e928-450b-b701-adc4f1b028cd",
+    "runId": "3dfa607a-d5a8-4602-bd0c-76524841195e",
+    "timestamp": "2026-05-31T15:57:58.639Z",
+    "level": "info",
+    "code": "SYNC_DONE",
+    "message": "Sync dokončen.",
+    "details": "Sync dokončen: 116 celkem, 0 nové, 0 změn, 116 archivováno, 0 beze změny, 115 chyb"
+  },
+  {
+    "id": "0d7d8fb6-da16-4d2e-85b7-d8a69400ccef",
+    "runId": "3dfa607a-d5a8-4602-bd0c-76524841195e",
+    "timestamp": "2026-05-31T15:57:58.612Z",
+    "level": "info",
+    "code": "SYNC_START",
+    "message": "Ruční sync spuštěn.",
+    "details": "Provider=mock; worksheet=GTH Provozy; dryRun=false"
+  }
+]

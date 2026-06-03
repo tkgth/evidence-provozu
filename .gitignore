@@ -1,0 +1,6 @@
+node_modules
+dist
+adminapi.err.log
+adminapi.out.log
+.env
+.env.*

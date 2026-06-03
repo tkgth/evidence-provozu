@@ -1,0 +1,998 @@
+[
+  {
+    "id": "2808b442-8707-4c87-8897-c869e1d909c8",
+    "timestamp": "2026-06-03T07:09:57.057Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "create",
+    "changedFields": [
+      "cokoliv"
+    ],
+    "summary": "create cokoliv"
+  },
+  {
+    "id": "bfcf879d-c0a9-4a0d-9165-6a83d144b9b4",
+    "timestamp": "2026-06-02T17:48:29.509Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "credit.icon"
+    ],
+    "summary": "credit.icon"
+  },
+  {
+    "id": "9079225c-d28b-426a-ad19-e1a5d5da70bb",
+    "timestamp": "2026-06-02T17:48:17.738Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "networkDocumentationLink"
+    ],
+    "summary": "delete networkDocumentationLink; removed 0 attachments"
+  },
+  {
+    "id": "ad305625-7804-4c36-b1ed-6d903a5a3de5",
+    "timestamp": "2026-06-02T17:48:11.294Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "network.icon"
+    ],
+    "summary": "network.icon"
+  },
+  {
+    "id": "639615e5-936b-4936-bf15-b1e3ff08e2af",
+    "timestamp": "2026-06-02T17:47:57.610Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "access.icon"
+    ],
+    "summary": "access.icon"
+  },
+  {
+    "id": "84b0acc9-b362-464a-8826-64e52c511878",
+    "timestamp": "2026-06-02T17:47:45.719Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "itContact.icon"
+    ],
+    "summary": "itContact.icon"
+  },
+  {
+    "id": "fc970e55-e4b4-43bf-93ff-6a4b25904f38",
+    "timestamp": "2026-06-02T17:31:35.310Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "other.sortOrder"
+    ],
+    "summary": "other.sortOrder"
+  },
+  {
+    "id": "60e6f027-13b5-43fb-adbb-4bd15818866b",
+    "timestamp": "2026-06-02T17:31:35.226Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "test.sortOrder"
+    ],
+    "summary": "test.sortOrder"
+  },
+  {
+    "id": "66a9c251-57f1-4c99-8a25-6c4f6f3ca6cc",
+    "timestamp": "2026-06-02T17:28:43.309Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "worksheetName"
+    ],
+    "summary": "worksheetName: \"GTH Provozy\" → \"IT Dokumentace\""
+  },
+  {
+    "id": "113b4abc-69e6-401d-a726-ddd1d9d5c602",
+    "timestamp": "2026-06-02T17:27:18.234Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "responsibleItPerson"
+    ],
+    "summary": "delete responsibleItPerson; removed 0 attachments"
+  },
+  {
+    "id": "d378111e-2357-4eb0-ade7-0464df84368f",
+    "timestamp": "2026-06-02T17:27:11.522Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "itContactPerson"
+    ],
+    "summary": "delete itContactPerson; removed 0 attachments"
+  },
+  {
+    "id": "2999ddb0-b0f1-4dc1-9552-4334d6e81844",
+    "timestamp": "2026-06-02T17:27:01.185Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "vstup"
+    ],
+    "summary": "delete vstup; removed 0 attachments"
+  },
+  {
+    "id": "e41bdf4f-4717-422b-925a-bc9b44b4ebc2",
+    "timestamp": "2026-06-02T17:26:52.541Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "accessNote"
+    ],
+    "summary": "delete accessNote; removed 0 attachments"
+  },
+  {
+    "id": "a4f969b7-0821-48ae-953d-059e701301d1",
+    "timestamp": "2026-06-02T17:26:42.686Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "access.icon"
+    ],
+    "summary": "access.icon"
+  },
+  {
+    "id": "46146f30-dc82-4e26-b335-048225b5e249",
+    "timestamp": "2026-06-02T17:26:04.471Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "itContact.sortOrder"
+    ],
+    "summary": "itContact.sortOrder"
+  },
+  {
+    "id": "bccb48e7-1367-4dce-b698-95eaa6c59b82",
+    "timestamp": "2026-06-02T17:26:04.426Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "update",
+    "changedFields": [
+      "access.sortOrder"
+    ],
+    "summary": "access.sortOrder"
+  },
+  {
+    "id": "b2501876-f2eb-4f3e-90f2-57321079b736",
+    "timestamp": "2026-06-02T17:25:51.096Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "create",
+    "changedFields": [
+      "test"
+    ],
+    "summary": "create test"
+  },
+  {
+    "id": "7aff920a-3384-4eeb-982f-3abaabc995fd",
+    "timestamp": "2026-06-02T17:03:29.540Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "create",
+    "changedFields": [
+      "vstup",
+      "ServerS4",
+      "itContactPerson",
+      "responsibleItPerson",
+      "networkDocumentationLink",
+      "cardStatus"
+    ],
+    "summary": "vstup, ServerS4, itContactPerson, responsibleItPerson, networkDocumentationLink, cardStatus"
+  },
+  {
+    "id": "9db77826-0275-4e42-be89-97757fe484aa",
+    "timestamp": "2026-06-02T16:48:36.810Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "cardTags"
+    ],
+    "summary": "create cardTags"
+  },
+  {
+    "id": "cced3fbe-5037-4bee-985d-796214f47d41",
+    "timestamp": "2026-06-02T16:48:36.770Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "cardComplete"
+    ],
+    "summary": "create cardComplete"
+  },
+  {
+    "id": "215698d5-be8b-4014-977c-b8194c8d21dd",
+    "timestamp": "2026-06-02T16:48:36.732Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "nextCheckDate"
+    ],
+    "summary": "create nextCheckDate"
+  },
+  {
+    "id": "65b55254-d62a-4a13-a755-1589fc46313c",
+    "timestamp": "2026-06-02T16:48:36.689Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "lastCheckDate"
+    ],
+    "summary": "create lastCheckDate"
+  },
+  {
+    "id": "604e5bff-7701-425d-8e52-ac39993641e0",
+    "timestamp": "2026-06-02T16:48:36.647Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "cardStatus"
+    ],
+    "summary": "create cardStatus"
+  },
+  {
+    "id": "2660a22f-a917-464f-9957-37da6595d57b",
+    "timestamp": "2026-06-02T16:48:36.604Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "responsibleItPerson"
+    ],
+    "summary": "create responsibleItPerson"
+  },
+  {
+    "id": "5cee5044-9895-424c-b93b-513ed9dfe40b",
+    "timestamp": "2026-06-02T16:48:36.565Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "itContactPerson"
+    ],
+    "summary": "create itContactPerson"
+  },
+  {
+    "id": "47133391-64d9-4302-906d-66e512d57cce",
+    "timestamp": "2026-06-02T16:48:36.527Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "accessNote"
+    ],
+    "summary": "create accessNote"
+  },
+  {
+    "id": "70252a8c-46d7-4d13-903f-36b649cf2be7",
+    "timestamp": "2026-06-02T16:48:36.459Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "create",
+    "changedFields": [
+      "other"
+    ],
+    "summary": "create other"
+  },
+  {
+    "id": "b1579c75-fb24-43b5-b486-c27ec20ea343",
+    "timestamp": "2026-06-02T13:01:49.246Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "create",
+    "changedFields": [
+      "itContact"
+    ],
+    "summary": "create itContact"
+  },
+  {
+    "id": "c4e6bf0d-5fb7-467c-a47e-1f873742e3ea",
+    "timestamp": "2026-06-02T13:00:47.319Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "upsert",
+    "changedFields": [
+      "vstup"
+    ],
+    "summary": "vstup"
+  },
+  {
+    "id": "86b38cb0-2c69-43bc-a2a4-14b18e82cd5f",
+    "timestamp": "2026-06-02T13:00:38.464Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "vstup"
+    ],
+    "summary": "create vstup"
+  },
+  {
+    "id": "30f9c40a-6f33-49a7-a93e-d118db1691ef",
+    "timestamp": "2026-06-02T13:00:20.924Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "klic"
+    ],
+    "summary": "delete klic; removed 0 attachments"
+  },
+  {
+    "id": "40f616f5-4a8f-43e3-8d14-b42c8ad70201",
+    "timestamp": "2026-06-02T13:00:04.132Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "upsert",
+    "changedFields": [
+      "klic",
+      "ServerS4"
+    ],
+    "summary": "klic, ServerS4"
+  },
+  {
+    "id": "0aff6327-d79a-4dd8-a6f8-f4ddc2c68f33",
+    "timestamp": "2026-06-02T12:55:22.043Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "klic"
+    ],
+    "summary": "create klic"
+  },
+  {
+    "id": "94205d0d-a424-4fdb-9326-f6e95d5c3e40",
+    "timestamp": "2026-06-02T12:50:33.233Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "vjezd"
+    ],
+    "summary": "delete vjezd; removed 0 attachments"
+  },
+  {
+    "id": "f9f50946-d299-44d1-828c-955ee65e640a",
+    "timestamp": "2026-06-02T12:50:25.998Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "accessNote"
+    ],
+    "summary": "delete accessNote; removed 0 attachments"
+  },
+  {
+    "id": "fb21c988-1baa-4d98-90fd-ef0273436ef1",
+    "timestamp": "2026-06-02T12:48:11.732Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "ServerS4"
+    ],
+    "summary": "create ServerS4"
+  },
+  {
+    "id": "00a21c43-7d21-4be0-8fda-7fb816130f1c",
+    "timestamp": "2026-06-02T12:48:11.717Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "vjezd"
+    ],
+    "summary": "create vjezd"
+  },
+  {
+    "id": "82a92e4f-d580-4e92-b638-90a617e5b58e",
+    "timestamp": "2026-06-02T12:48:11.694Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "accessNote"
+    ],
+    "summary": "create accessNote"
+  },
+  {
+    "id": "423a4188-05f4-44f3-9393-efa861db8b6c",
+    "timestamp": "2026-06-02T12:44:15.162Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "delete",
+    "changedFields": [
+      "itContact",
+      "itContactPerson",
+      "responsibleItPerson"
+    ],
+    "summary": "IT kontakt z provozu removed; 2 fields and 0 attachments deleted"
+  },
+  {
+    "id": "d7ac07ba-598a-4d77-b410-a5261317178e",
+    "timestamp": "2026-06-02T12:44:15.144Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "ServerS4"
+    ],
+    "summary": "delete ServerS4; removed 0 attachments"
+  },
+  {
+    "id": "ab21aff8-cd46-4c2f-9903-d322dbc2df4e",
+    "timestamp": "2026-06-02T12:33:35.484Z",
+    "actor": "IT admin",
+    "entity": "IT_CardSectionDefinition",
+    "action": "delete",
+    "changedFields": [
+      "other",
+      "cardStatus",
+      "lastCheckDate",
+      "nextCheckDate",
+      "cardComplete",
+      "cardTags"
+    ],
+    "summary": "Ostatní removed; 5 fields and 0 attachments deleted"
+  },
+  {
+    "id": "db7fc55e-d2b2-4877-b364-1825f3663a5d",
+    "timestamp": "2026-06-02T12:33:14.831Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "vjezd"
+    ],
+    "summary": "delete vjezd; removed 0 attachments"
+  },
+  {
+    "id": "e18f573a-b625-4453-93f8-a801ce67ee9e",
+    "timestamp": "2026-06-02T12:32:41.926Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "vjezd"
+    ],
+    "summary": "create vjezd"
+  },
+  {
+    "id": "41b9ae1a-f3e1-4a36-be11-d9a786cd4557",
+    "timestamp": "2026-06-02T12:32:34.220Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "accessNote"
+    ],
+    "summary": "delete accessNote; removed 0 attachments"
+  },
+  {
+    "id": "d450e5a1-9421-40f0-be60-ef7485046160",
+    "timestamp": "2026-06-02T12:32:21.770Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "delete",
+    "changedFields": [
+      "vjezd"
+    ],
+    "summary": "delete vjezd; removed 0 attachments"
+  },
+  {
+    "id": "e1a76706-8607-43ef-a537-5224550d661d",
+    "timestamp": "2026-06-02T11:13:39.067Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "sourceWorkbook"
+    ],
+    "summary": "sourceWorkbook: \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.x\" → \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.xlsx\""
+  },
+  {
+    "id": "1c047e2f-24e7-4b81-a214-cb01f1e39539",
+    "timestamp": "2026-06-02T11:13:32.857Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "sourceWorkbook",
+      "provider"
+    ],
+    "summary": "sourceWorkbook: \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.xlsx\" → \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.x\"; provider: \"mock\" → \"sharepoint\""
+  },
+  {
+    "id": "cfb8922b-815f-409e-9251-35669e5e6aec",
+    "timestamp": "2026-06-02T10:38:08.262Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "create",
+    "changedFields": [
+      "ServerS4",
+      "itContactPerson",
+      "responsibleItPerson",
+      "networkDocumentationLink",
+      "cardStatus"
+    ],
+    "summary": "ServerS4, itContactPerson, responsibleItPerson, networkDocumentationLink, cardStatus"
+  },
+  {
+    "id": "eb6bde25-1234-4635-b2e1-9c3b882abb97",
+    "timestamp": "2026-06-02T10:33:39.360Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "disable",
+    "changedFields": [
+      "vjezd.enabled"
+    ],
+    "summary": "vjezd.enabled"
+  },
+  {
+    "id": "fa6eea13-dcd9-471a-9183-c25feff3bc42",
+    "timestamp": "2026-06-02T10:33:31.731Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "disable",
+    "changedFields": [
+      "accessNote.enabled"
+    ],
+    "summary": "accessNote.enabled"
+  },
+  {
+    "id": "0f7a32ac-35e0-4b8a-9f2e-4a63028159e2",
+    "timestamp": "2026-06-02T10:30:19.694Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "update",
+    "changedFields": [
+      "accessNote.type"
+    ],
+    "summary": "accessNote.type"
+  },
+  {
+    "id": "e950547d-898a-4551-bb78-7b82b09abffd",
+    "timestamp": "2026-06-02T10:16:01.050Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "vjezd"
+    ],
+    "summary": "create vjezd"
+  },
+  {
+    "id": "c0e0e70c-c33b-4c93-9be6-4bd53c93b69c",
+    "timestamp": "2026-06-02T10:13:39.352Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozGalleryPhoto",
+    "action": "upload",
+    "changedFields": [
+      "gallery",
+      "064f5e75-297f-4a66-b9c8-442c27c941b2"
+    ],
+    "summary": "Logo do e-mailu CZ(2).jpg"
+  },
+  {
+    "id": "5a60f1ca-0a99-42f5-9bc4-8c2799a6b9fb",
+    "timestamp": "2026-05-31T19:40:31.437Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "create",
+    "changedFields": [
+      "accessNote",
+      "ServerS4",
+      "itContactPerson",
+      "responsibleItPerson",
+      "networkDocumentationLink",
+      "cardStatus"
+    ],
+    "summary": "accessNote, ServerS4, itContactPerson, responsibleItPerson, networkDocumentationLink, cardStatus"
+  },
+  {
+    "id": "ac04c30b-1851-4f5d-b017-c0f45235b856",
+    "timestamp": "2026-05-31T19:40:06.749Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozGalleryPhoto",
+    "action": "upload",
+    "changedFields": [
+      "gallery",
+      "6238d686-1c42-485a-be77-746dc98a4df2",
+      "gallery",
+      "4aacda33-0cd1-4c94-b4f2-87a84feef690",
+      "gallery",
+      "ca07aefa-1879-4b3e-86dc-1fc89d7a6deb"
+    ],
+    "summary": "Logo do e-mailu CZ(2).jpg, Screenshot_2026-05-22-07-50-22-084_com.android.chrome(1).jpg, Logo do e-mailu CZ(1).jpg"
+  },
+  {
+    "id": "316e2c63-51e6-4fd3-adf5-8dcfee68b5dd",
+    "timestamp": "2026-05-31T19:17:42.075Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardAttachment",
+    "action": "delete",
+    "changedFields": [
+      "itContact"
+    ],
+    "summary": "Logo do e-mailu CZ.jpg deleted"
+  },
+  {
+    "id": "13bba8fe-b30f-4466-8d3e-327b2c1c2f80",
+    "timestamp": "2026-05-31T19:15:50.579Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardAttachment",
+    "action": "delete",
+    "changedFields": [
+      "access",
+      "accessNote"
+    ],
+    "summary": "Screenshot_2026-05-22-07-50-22-084_com.android.chrome.jpg deleted"
+  },
+  {
+    "id": "744ae2d1-7a83-4fb0-b3e3-0a31ae595a08",
+    "timestamp": "2026-05-31T18:33:32.084Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "disable",
+    "changedFields": [
+      "lastCheckDate.enabled"
+    ],
+    "summary": "lastCheckDate.enabled"
+  },
+  {
+    "id": "2891ce68-e92b-4dd3-97b1-94ccb31d75ca",
+    "timestamp": "2026-05-31T18:33:29.528Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "disable",
+    "changedFields": [
+      "nextCheckDate.enabled"
+    ],
+    "summary": "nextCheckDate.enabled"
+  },
+  {
+    "id": "15d10810-0692-4489-8032-38c5017f7832",
+    "timestamp": "2026-05-31T18:31:02.196Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "update",
+    "changedFields": [
+      "accessNote.enabled"
+    ],
+    "summary": "accessNote.enabled"
+  },
+  {
+    "id": "8df28cf5-7958-456c-bcd9-a7c1681f787a",
+    "timestamp": "2026-05-31T18:24:42.157Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozGalleryPhoto",
+    "action": "update",
+    "changedFields": [
+      "title",
+      "description"
+    ],
+    "summary": "Screenshot_2026-05-22-07-50-22-084_com.android.chrome.jpg: metadata updated"
+  },
+  {
+    "id": "f07cc4f6-6750-4a04-a145-49e4fb1623f7",
+    "timestamp": "2026-05-31T18:24:23.464Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozGalleryPhoto",
+    "action": "upload",
+    "changedFields": [
+      "gallery",
+      "7c8069b0-2c63-4749-a59b-615852353de4"
+    ],
+    "summary": "Screenshot_2026-05-22-07-50-22-084_com.android.chrome.jpg"
+  },
+  {
+    "id": "7bdbb7cb-58ad-4b3d-9bac-51e9df8d4183",
+    "timestamp": "2026-05-31T18:15:21.513Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "upsert",
+    "changedFields": [
+      "responsibleItPerson"
+    ],
+    "summary": "responsibleItPerson"
+  },
+  {
+    "id": "dd49b8e3-0f6d-4cc7-8d20-ea2308fda62b",
+    "timestamp": "2026-05-31T18:14:52.033Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "disable",
+    "changedFields": [],
+    "summary": "Bez změn"
+  },
+  {
+    "id": "c20cddff-520d-4c0a-9f96-3465eef82064",
+    "timestamp": "2026-05-31T18:14:49.835Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "disable",
+    "changedFields": [
+      "accessNote.enabled"
+    ],
+    "summary": "accessNote.enabled"
+  },
+  {
+    "id": "5b8bd1c5-7576-4e17-94ab-ba6a73ff474b",
+    "timestamp": "2026-05-31T18:13:53.135Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "upsert",
+    "changedFields": [
+      "networkDocumentationLink"
+    ],
+    "summary": "networkDocumentationLink"
+  },
+  {
+    "id": "45355bcc-2d10-435f-8f3d-34d4b61eae3e",
+    "timestamp": "2026-05-31T18:13:34.955Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "upsert",
+    "changedFields": [
+      "accessNote"
+    ],
+    "summary": "accessNote"
+  },
+  {
+    "id": "7dd4fe84-0b42-4415-80fc-c27bcbe37cdf",
+    "timestamp": "2026-05-31T18:13:21.283Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "upsert",
+    "changedFields": [
+      "itContactPerson"
+    ],
+    "summary": "itContactPerson"
+  },
+  {
+    "id": "66b193db-33db-4851-ac60-7b8b4c950590",
+    "timestamp": "2026-05-31T17:54:41.242Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "disable",
+    "changedFields": [
+      "cardComplete.enabled"
+    ],
+    "summary": "cardComplete.enabled"
+  },
+  {
+    "id": "d933b52e-4735-4c1d-aa5a-0c4ca6ed61fc",
+    "timestamp": "2026-05-31T17:54:38.296Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "disable",
+    "changedFields": [
+      "cardTags.enabled"
+    ],
+    "summary": "cardTags.enabled"
+  },
+  {
+    "id": "efe63530-f70e-4c7e-85dc-a52703c7a8e4",
+    "timestamp": "2026-05-31T17:52:00.048Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "upsert",
+    "changedFields": [
+      "ServerS4"
+    ],
+    "summary": "ServerS4"
+  },
+  {
+    "id": "0b96d583-d6f2-42d9-b6e1-a6d1e51bbf4b",
+    "timestamp": "2026-05-31T17:28:13.952Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardAttachment",
+    "action": "upload",
+    "changedFields": [
+      "creditHw"
+    ],
+    "summary": "Účtenky(1).xlsx @ creditHw"
+  },
+  {
+    "id": "09955ffe-e434-4503-b6ae-a8be0909c76a",
+    "timestamp": "2026-05-31T17:27:48.124Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "upsert",
+    "changedFields": [
+      "ServerS4"
+    ],
+    "summary": "ServerS4"
+  },
+  {
+    "id": "7b66bc88-5bb6-4199-a42f-a0cecea8fdf3",
+    "timestamp": "2026-05-31T17:26:26.039Z",
+    "actor": "IT admin",
+    "entity": "IT_CardFieldDefinition",
+    "action": "create",
+    "changedFields": [
+      "ServerS4"
+    ],
+    "summary": "create ServerS4"
+  },
+  {
+    "id": "be0165f9-f776-4ea3-a2a6-eca0561666e7",
+    "timestamp": "2026-05-31T17:23:56.899Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardAttachment",
+    "action": "upload",
+    "changedFields": [
+      "access",
+      "accessNote"
+    ],
+    "summary": "Screenshot_2026-05-22-07-50-22-084_com.android.chrome.jpg @ access.accessNote"
+  },
+  {
+    "id": "06cfece1-ed26-4b44-8e3b-0c71997353d6",
+    "timestamp": "2026-05-31T17:18:16.526Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardAttachment",
+    "action": "upload",
+    "changedFields": [
+      "itContact"
+    ],
+    "summary": "Logo do e-mailu CZ.jpg @ itContact"
+  },
+  {
+    "id": "6f810a97-9d50-4dc9-91dd-0247fea5dbc1",
+    "timestamp": "2026-05-31T17:12:46.687Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardAttachment",
+    "action": "delete",
+    "changedFields": [
+      "network"
+    ],
+    "summary": "Účtenky(1).xlsx deleted"
+  },
+  {
+    "id": "7c38bf68-1dcf-452b-b566-8bf0d4e9a894",
+    "timestamp": "2026-05-31T17:12:26.752Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardAttachment",
+    "action": "upload",
+    "changedFields": [
+      "network"
+    ],
+    "summary": "Účtenky(1).xlsx @ network"
+  },
+  {
+    "id": "bf84795a-2b4e-407c-867f-987fe241e623",
+    "timestamp": "2026-05-31T17:11:40.948Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "runtimeFlags.dryRun"
+    ],
+    "summary": "runtimeFlags.dryRun: false → true"
+  },
+  {
+    "id": "660dda3a-c3c2-4f7e-8de6-c15da1cc52fe",
+    "timestamp": "2026-05-31T16:47:27.642Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "sourceWorkbook"
+    ],
+    "summary": "sourceWorkbook: \"https://gthcz.sharepoint.com/:x:/r/_layouts/15/Doc.aspx\" → \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.xlsx\""
+  },
+  {
+    "id": "24781a84-6e71-45f5-a2a5-274140a6848c",
+    "timestamp": "2026-05-31T16:47:12.008Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "sourceWorkbook"
+    ],
+    "summary": "sourceWorkbook: \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.xlsx\" → \"https://gthcz.sharepoint.com/:x:/r/_layouts/15/Doc.aspx\""
+  },
+  {
+    "id": "b4b6f420-f8cd-451b-a2e4-cb5f96810384",
+    "timestamp": "2026-05-31T16:46:12.934Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "sourceWorkbook"
+    ],
+    "summary": "sourceWorkbook: \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.x\" → \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.xlsx\""
+  },
+  {
+    "id": "511f52c8-d616-4991-b936-2edac0c804d6",
+    "timestamp": "2026-05-31T16:44:26.992Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "sourceWorkbook"
+    ],
+    "summary": "sourceWorkbook: \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.xlsx\" → \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.x\""
+  },
+  {
+    "id": "d3407faa-7296-48a7-96fd-7b791dbc5720",
+    "timestamp": "2026-05-31T16:39:47.786Z",
+    "actor": "UI user",
+    "entity": "IT_ProvozCardValues",
+    "action": "create",
+    "changedFields": [
+      "accessNote",
+      "itContactPerson",
+      "responsibleItPerson",
+      "networkDocumentationLink",
+      "cardStatus",
+      "lastCheckDate",
+      "nextCheckDate",
+      "cardComplete",
+      "cardTags"
+    ],
+    "summary": "accessNote, itContactPerson, responsibleItPerson, networkDocumentationLink, cardStatus, lastCheckDate, nextCheckDate, cardComplete, cardTags"
+  },
+  {
+    "id": "b7265442-a9f3-43e5-9f64-c61b8b3c743b",
+    "timestamp": "2026-05-31T16:03:22.190Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "sourceWorkbook"
+    ],
+    "summary": "sourceWorkbook: \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\\" → \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.xlsx\""
+  },
+  {
+    "id": "430d02a8-be88-4189-b84d-44a204749853",
+    "timestamp": "2026-05-31T16:03:13.969Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "sourceWorkbook"
+    ],
+    "summary": "sourceWorkbook: \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\Kontakty GTH Česká republika – kopie.xlsx\" → \"C:\\\\Users\\\\TomášKocourek\\\\Documents\\\\GTH evidence provozů v3\\\\\""
+  },
+  {
+    "id": "a177179d-ee62-43c6-8eb2-c48889c18882",
+    "timestamp": "2026-05-31T15:59:09.287Z",
+    "actor": "IT admin",
+    "entity": "IT_AppConfig",
+    "action": "update",
+    "changedFields": [
+      "runtimeFlags.enableDetailedLogs"
+    ],
+    "summary": "runtimeFlags.enableDetailedLogs: false → true"
+  }
+]

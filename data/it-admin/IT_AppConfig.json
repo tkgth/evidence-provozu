@@ -1,0 +1,19 @@
+{
+  "id": "default",
+  "sourceWorkbook": "C:\\Users\\TomášKocourek\\Documents\\GTH evidence provozů v3\\Kontakty GTH Česká republika – kopie.xlsx",
+  "provider": "sharepoint",
+  "syncMode": "manual",
+  "worksheetName": "IT Dokumentace",
+  "runtimeFlags": {
+    "allowManualSync": true,
+    "enableDetailedLogs": true,
+    "dryRun": true
+  },
+  "housekeeping": {
+    "syncRunRetentionDays": 90,
+    "syncLogRetentionDays": 30,
+    "maxLogsPerRun": 20
+  },
+  "updatedAt": "2026-06-02T17:28:43.309Z",
+  "updatedBy": "IT admin"
+}
